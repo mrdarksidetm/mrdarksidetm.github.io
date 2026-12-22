@@ -1,16 +1,16 @@
 <div align="center">
   <img src="public\Codeium\Codeium Banner\SVG\Codeium - Banner Transparent White.svg" alt="Codeium Banner" height="200"/><br><br>
-  <a href="https://github.com/junksidetm/junksidetm.github.io"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
+  <a href="https://github.com/mrdarksidetm/mrdarksidetm.github.io"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
   <a href="https://codeberg.org/mrdarksidetm/pages"><img src="https://img.shields.io/badge/Codeberg-Mirror-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg Mirror" /></a>
   <a href="https://gitlab.com/mrdarksidetm/mrdarksidetm.gitlab.io"><img src="https://img.shields.io/badge/GitLab-Mirror-fc6d26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab Mirror" /></a>
-  <a href="https://github.com/junksidetm/junksidetm.github.io/actions"><img src="https://github.com/junksidetm/junksidetm.github.io/actions/workflows/pages/pages-build-deployment/badge.svg" alt="Pages Deployment" /></a>
+  <a href="https://github.com/mrdarksidetm/mrdarksidetm.github.io/actions"><img src="https://github.com/mrdarksidetm/mrdarksidetm.github.io/actions/workflows/pages/pages-build-deployment/badge.svg" alt="Pages Deployment" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT" /></a>
 
 <br>
 
-**Codeium** is the official central portal and software ecosystem hub for all applications, utilities, and system toolkits engineered by **Abhijeet Yadav** ([@junksidetm](https://github.com/junksidetm)).
+**Codeium** is the official central portal and software ecosystem hub for all applications, utilities, and system toolkits engineered by **Abhijeet Yadav** ([@mrdarksidetm](https://github.com/mrdarksidetm)).
 
-  <a href="https://junksidetm.github.io/"><img src="https://raw.githubusercontent.com/junksidetm/assests/2059cd31ecfc7cd57fab1d30a4baa11810783b48/Images/badges/SVG%20-%20Version/Website%20Badge.svg" width ="300"></a>
+  <a href="https://mrdarksidetm.github.io/"><img src="https://raw.githubusercontent.com/mrdarksidetm/assests/2059cd31ecfc7cd57fab1d30a4baa11810783b48/Images/badges/SVG%20-%20Version/Website%20Badge.svg" width ="300"></a>
 </div>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <h2><img src="public\developer.png" height="20"> Developer & Philosophy </h2>
 
-Built with ❤️ by **Abhijeet Yadav** ([@junksidetm](https://github.com/junksidetm)).
+Built with ❤️ by **Abhijeet Yadav** ([@mrdarksidetm](https://github.com/mrdarksidetm)).
 
 All software in this arsenal follows the **Local-First, Privacy-First Mandate**:
 - Zero telemetry and zero cloud dependencies.
@@ -33,7 +33,7 @@ All software in this arsenal follows the **Local-First, Privacy-First Mandate**:
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/junksidetm.github.io](https://github.com/junksidetm/junksidetm.github.io)
+- **Main (GitHub)**: [github.com/mrdarksidetm/mrdarksidetm.github.io](https://github.com/mrdarksidetm/mrdarksidetm.github.io)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/pages](https://codeberg.org/mrdarksidetm/pages)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/mrdarksidetm.gitlab.io](https://gitlab.com/mrdarksidetm/mrdarksidetm.gitlab.io), live at [mrdarksidetm.gitlab.io](https://mrdarksidetm.gitlab.io)
 - **Live (Codeberg Pages)**: [mrdarksidetm.codeberg.page](https://mrdarksidetm.codeberg.page)

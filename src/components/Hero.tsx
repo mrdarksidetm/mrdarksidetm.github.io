@@ -29,7 +29,7 @@ export const Hero: React.FC<HeroProps> = ({ onDeepDive }) => {
         {/* Top-Right: (GitHub Logo) GitHub Button */}
         <div className="flex items-center">
           <a
-            href="https://github.com/junksidetm/"
+            href="https://github.com/mrdarksidetm/"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 hover:border-purple-500/50 text-white text-xs sm:text-sm font-semibold transition-all duration-300 shadow-md hover:shadow-purple-500/20 active:scale-95"

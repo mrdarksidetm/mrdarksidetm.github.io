@@ -27,7 +27,7 @@ export default function AboutPage() {
         <div className="p-8 sm:p-10 rounded-3xl bg-[#11141f]/90 border border-purple-500/30 shadow-2xl mb-12 flex flex-col md:flex-row items-center gap-8">
           <div className="w-28 h-28 rounded-3xl bg-gradient-to-br from-purple-600 via-indigo-600 to-cyan-500 p-[2px] shadow-xl shrink-0">
             <div className="w-full h-full bg-[#0d0f17] rounded-[22px] flex items-center justify-center overflow-hidden p-3">
-              <img src="/logo.svg" alt="junksidetm" className="w-full h-full object-contain" />
+              <img src="/logo.svg" alt="mrdarksidetm" className="w-full h-full object-contain" />
             </div>
           </div>
 
@@ -115,7 +115,7 @@ export default function AboutPage() {
 
       {/* Footer */}
       <footer className="border-t border-white/5 bg-[#07080c] py-8 text-center text-xs font-mono text-slate-500">
-        junksidetm • High-Performance Systems Laboratory
+        mrdarksidetm • High-Performance Systems Laboratory
       </footer>
     </div>
   );

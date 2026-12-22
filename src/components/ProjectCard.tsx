@@ -138,7 +138,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpenQr }) =
                   </p>
                   <div className="flex flex-col sm:flex-row items-center gap-2.5 pt-3 border-t border-purple-500/15">
                     <a
-                      href="https://github.com/junksidetm/Brave-Origin-Profile-Windows"
+                      href="https://github.com/mrdarksidetm/Brave-Origin-Profile-Windows"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full sm:flex-1 py-2.5 px-3 text-center rounded-xl bg-purple-900/40 hover:bg-purple-800/60 text-xs text-purple-200 font-semibold border border-purple-500/25 transition-all flex items-center justify-center gap-2"
@@ -147,7 +147,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpenQr }) =
                       <span>Windows Repository</span>
                     </a>
                     <a
-                      href="https://junksidetm.github.io/Brave-Origin-Profile-Windows/"
+                      href="https://mrdarksidetm.github.io/Brave-Origin-Profile-Windows/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full sm:flex-1 py-2.5 px-3 text-center rounded-xl bg-purple-600 hover:bg-purple-500 text-xs text-white font-bold border border-purple-500/35 shadow-lg shadow-purple-600/30 transition-all flex items-center justify-center gap-2"
@@ -173,7 +173,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpenQr }) =
                   </p>
                   <div className="flex flex-col sm:flex-row items-center gap-2.5 pt-3 border-t border-purple-500/15">
                     <a
-                      href="https://github.com/junksidetm/Brave-Origin-Profile-MacOS"
+                      href="https://github.com/mrdarksidetm/Brave-Origin-Profile-MacOS"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full sm:flex-1 py-2.5 px-3 text-center rounded-xl bg-purple-900/40 hover:bg-purple-800/60 text-xs text-purple-200 font-semibold border border-purple-500/25 transition-all flex items-center justify-center gap-2"
@@ -182,7 +182,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpenQr }) =
                       <span>macOS Repository</span>
                     </a>
                     <a
-                      href="https://junksidetm.github.io/Brave-Origin-Profile-MacOS/"
+                      href="https://mrdarksidetm.github.io/Brave-Origin-Profile-MacOS/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full sm:flex-1 py-2.5 px-3 text-center rounded-xl bg-purple-600 hover:bg-purple-500 text-xs text-white font-bold border border-purple-500/35 shadow-lg shadow-purple-600/30 transition-all flex items-center justify-center gap-2"

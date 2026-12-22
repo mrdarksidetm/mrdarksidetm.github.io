@@ -18,7 +18,7 @@ const monoFont = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "Codeium",
-  description: "Official software showcase of Codeium (Darkside Studio): Flagship Native Android Jetpack Compose & Flutter architectures, WebAssembly runtimes, and system automation suites by Abhijeet Yadav (@junksidetm).",
+  description: "Official software showcase of Codeium (Darkside Studio): Flagship Native Android Jetpack Compose & Flutter architectures, WebAssembly runtimes, and system automation suites by Abhijeet Yadav (@mrdarksidetm).",
   keywords: [
     "Codeium",
     "Darkside Studio",
@@ -28,10 +28,10 @@ export const metadata: Metadata = {
     "Material 3 Expressive",
     "WebAssembly",
     "Next.js",
-    "junksidetm",
+    "mrdarksidetm",
     "mrdarksidetm"
   ],
-  authors: [{ name: "Abhijeet Yadav", url: "https://github.com/junksidetm" }],
+  authors: [{ name: "Abhijeet Yadav", url: "https://github.com/mrdarksidetm" }],
   icons: {
     icon: "/codeium-logo.svg",
     apple: "/codeium-logo.svg",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Codeium",
     description: "Official software showcase of Codeium (Darkside Studio): Native Android Compose, Flutter M3, WebAssembly, and Automation Tools.",
-    url: "https://junksidetm.github.io",
+    url: "https://mrdarksidetm.github.io",
     siteName: "Codeium",
     images: [
       {

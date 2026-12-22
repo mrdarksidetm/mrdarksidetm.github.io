@@ -179,14 +179,14 @@ export default function HomePage() {
                       {activeMasterpiece === "emoji3d" ? (
                         <>
                           <a
-                            href="https://github.com/junksidetm/Google-Emoji-3D/releases/latest/download/NotoColorEmoji.ttf"
+                            href="https://github.com/mrdarksidetm/Google-Emoji-3D/releases/latest/download/NotoColorEmoji.ttf"
                             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-xs sm:text-sm font-bold shadow-lg shadow-purple-600/30 transition-all active:scale-95"
                           >
                             <Download size={15} />
                             <span>Download TTF Font</span>
                           </a>
                           <a
-                            href="https://github.com/junksidetm/Google-Emoji-3D"
+                            href="https://github.com/mrdarksidetm/Google-Emoji-3D"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-purple-950/40 hover:bg-purple-900/40 border border-purple-500/20 text-white text-xs sm:text-sm font-semibold transition-all"
@@ -198,7 +198,7 @@ export default function HomePage() {
                       ) : (
                         <>
                           <a
-                            href="https://junksidetm.github.io/physics-wonderland/"
+                            href="https://mrdarksidetm.github.io/physics-wonderland/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-xs sm:text-sm font-bold shadow-lg shadow-purple-600/30 transition-all active:scale-95"
@@ -207,7 +207,7 @@ export default function HomePage() {
                             <span>Launch Website</span>
                           </a>
                           <a
-                            href="https://github.com/junksidetm/physics-wonderland"
+                            href="https://github.com/mrdarksidetm/physics-wonderland"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-purple-950/40 hover:bg-purple-900/40 border border-purple-500/20 text-white text-xs sm:text-sm font-semibold transition-all"
@@ -258,14 +258,14 @@ export default function HomePage() {
                             if (activeMasterpiece === "emoji3d") {
                               setQrItem({
                                 name: "Google 3D Emoji",
-                                url: "https://github.com/junksidetm/Google-Emoji-3D/releases/latest/download/NotoColorEmoji.ttf",
+                                url: "https://github.com/mrdarksidetm/Google-Emoji-3D/releases/latest/download/NotoColorEmoji.ttf",
                                 label: "Point your phone camera to download TTF font directly",
                                 sublabel: "Direct TrueType Font (.ttf) Download",
                               });
                             } else {
                               setQrItem({
                                 name: "Physics Wonderland",
-                                url: "https://junksidetm.github.io/physics-wonderland/",
+                                url: "https://mrdarksidetm.github.io/physics-wonderland/",
                                 label: "Point your phone camera to open Physics Wonderland website",
                                 sublabel: "Interactive Web Simulation Sandbox",
                               });
@@ -285,8 +285,8 @@ export default function HomePage() {
                             onClick={() =>
                               handleCopyClone(
                                 activeMasterpiece === "emoji3d"
-                                  ? "git clone https://github.com/junksidetm/Google-Emoji-3D.git"
-                                  : "git clone https://github.com/junksidetm/physics-wonderland.git"
+                                  ? "git clone https://github.com/mrdarksidetm/Google-Emoji-3D.git"
+                                  : "git clone https://github.com/mrdarksidetm/physics-wonderland.git"
                               )
                             }
                             className="flex items-center gap-1 text-purple-400 hover:text-purple-300 transition-colors cursor-pointer"
@@ -296,7 +296,7 @@ export default function HomePage() {
                           </button>
                         </div>
                         <div className="text-purple-300 overflow-x-auto whitespace-nowrap pb-1">
-                          git clone https://github.com/junksidetm/{activeMasterpiece === "emoji3d" ? "Google-Emoji-3D" : "physics-wonderland"}.git
+                          git clone https://github.com/mrdarksidetm/{activeMasterpiece === "emoji3d" ? "Google-Emoji-3D" : "physics-wonderland"}.git
                         </div>
                       </div>
 

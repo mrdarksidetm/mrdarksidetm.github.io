@@ -57,27 +57,27 @@ export const Footer: React.FC = () => {
               </h4>
               <ul className="space-y-2.5 text-xs sm:text-sm">
                 <li>
-                  <a href="https://github.com/junksidetm/Wallet-Flutter" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Wallet-Flutter" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Wallet-Flutter (M3)
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/Google-Emoji-3D" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Google-Emoji-3D" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Google Emoji 3D
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/physics-wonderland" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/physics-wonderland" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Physics Wonderland
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/instafel" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/instafel" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Instafel (Unclone)
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Battery Checker
                   </a>
                 </li>
@@ -92,32 +92,32 @@ export const Footer: React.FC = () => {
               </h4>
               <ul className="space-y-2.5 text-xs sm:text-sm">
                 <li>
-                  <a href="https://github.com/junksidetm/Brave-Origin-Profile-Windows" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Brave-Origin-Profile-Windows" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Brave Profile (Windows)
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/Brave-Origin-Profile-MacOS" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Brave-Origin-Profile-MacOS" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Brave Profile (macOS)
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/vector-drawable-nextjs" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/vector-drawable-nextjs" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Vector Drawable Next.js
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/WinForge" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/WinForge" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     WinForge Power Tools
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/Wasm" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Wasm" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Wasm High-Speed Engine
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/junksidetm/Gboard-patches" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
+                  <a href="https://github.com/mrdarksidetm/Gboard-patches" target="_blank" rel="noopener noreferrer" className="hover:text-purple-300 transition-colors">
                     Gboard Patches (Morphe)
                   </a>
                 </li>
@@ -134,13 +134,13 @@ export const Footer: React.FC = () => {
                 {/* GitHub Main with Official Logo */}
                 <li>
                   <a
-                    href="https://github.com/junksidetm/"
+                    href="https://github.com/mrdarksidetm/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group hover:text-purple-300 transition-colors flex items-center gap-2.5 text-slate-300"
                   >
                     <Github size={16} className="text-white group-hover:scale-110 transition-transform shrink-0" />
-                    <span>GitHub Main (@junksidetm)</span>
+                    <span>GitHub Main (@mrdarksidetm)</span>
                   </a>
                 </li>
 
@@ -183,7 +183,7 @@ export const Footer: React.FC = () => {
                 {/* Developer Profile Link with Small Developer Photo & Big Text */}
                 <li className="pt-3 border-t border-purple-500/15 mt-3">
                   <a
-                    href="https://github.com/junksidetm/"
+                    href="https://github.com/mrdarksidetm/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group inline-flex items-center gap-3 text-white hover:text-purple-300 transition-all cursor-pointer"
@@ -202,7 +202,7 @@ export const Footer: React.FC = () => {
                         <span>Developer</span>
                         <ExternalLink size={14} className="text-purple-400 group-hover:translate-x-0.5 transition-transform" />
                       </span>
-                      <span className="text-[11px] font-mono text-purple-300/80">@junksidetm</span>
+                      <span className="text-[11px] font-mono text-purple-300/80">@mrdarksidetm</span>
                     </div>
                   </a>
                 </li>
